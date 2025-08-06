@@ -1,0 +1,20 @@
+{
+  "name": "hello-rainbow",
+  "version": "0.0.1",
+  "description": "Meu primeiro projeto node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "hello",
+    "first"
+  ],
+  "author": "Matheus Roque Arantes",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^5.5.0"
+  },
+  "type": "module"
+}
